@@ -11,3 +11,7 @@ Welcome to the aits-api wiki!
 - [Student Holds](https://github.com/uisits/aits-api/wiki/Student-Hold)
 - [Student Override](https://github.com/uisits/aits-api/wiki/Student-Override)
 - [Student Roster](https://github.com/uisits/aits-api/wiki/Student-Roster)
+- [Course Summary](https://github.com/uisits/aits-api/wiki/Course-Summary)
+- [Person Lookup](https://github.com/uisits/aits-api/wiki/Person-Lookup)
+- [Student Attribute](https://github.com/uisits/aits-api/wiki/Student-Attribute)
+- [Student Enrollment](https://github.com/uisits/aits-api/wiki/Student-Enrollment)
