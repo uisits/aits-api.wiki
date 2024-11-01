@@ -1,4 +1,4 @@
-# Request
+# Request using WS
 ```php
 use Uisits\AitsApi\Request\AitsCourseDetail;
 
@@ -134,5 +134,119 @@ Uisits\AitsApi\Response\CourseDetail\Instructor {#702 ▼ // routes/web.php:13
   +firstName: "Ryan"
   +middleName: "K."
   +lastName: "Williams"
+}
+```
+
+
+# Request using Azure
+```php
+use Uisits\AitsApi\Request\AzureRequest\AitsAzureCourseDetail;
+AitsAzureCourseDetail::get(term:'xxxxxx', crn: 'xxxxx');
+```
+
+# Response
+```php
+Uisits\AitsApi\Response\CourseDetail\CourseDetail {#937 ▼ // routes/web.php:64
+  #_additional: []
+  #_dataContext: null
+  +term: "420248"
+  +crn: "10025"
+  +subject: 
+Uisits\AitsApi\Response
+\
+Subject {#624 ▼
+    #_additional: []
+    #_dataContext: null
+    +code: "ECO"
+    +description: "Economics"
+  }
+  +number: "315"
+  +title: "Economics for Administration"
+  +sectionDescription: "Excludes: all ECO students, Freshmen, and Sophomores."
+  +sectionStatus: 
+Uisits\AitsApi\Response\CourseDetail
+\
+SectionStatus {#679 ▼
+    #_additional: []
+    #_dataContext: null
+    +code: "A"
+    +description: "Active"
+  }
+  +scheduleType: 
+Uisits\AitsApi\Response
+\
+ScheduleType {#718 ▼
+    #_additional: []
+    #_dataContext: null
+    +code: "ONL"
+    +description: "Online"
+  }
+  +gradableInd: "Y"
+  +sectionMaxEnrollment: 25
+  +sectionEnrollment: 18
+  +sectionAvailableSeats: 7
+  +crossListGroupID: null
+  +crossListSectionMaxEnrollment: null
+  +crossListSectionEnrollment: null
+  +crossListSectionAvailableSeats: null
+  +sectionRoomNumber: null
+  +sectionMeetingDays: null
+  +sectionMeetingHours: "--"
+  +sectionMeetingDates: "08/23/2024--12/07/2024"
+  +sectionBuildingDescription: null
+  +instructor: 
+Uisits\AitsApi\Response\CourseDetail
+\
+InstructorCollection {#732 ▼
+    #items: array:1 [▼
+      0 => 
+Uisits\AitsApi\Response\CourseDetail
+\
+Instructor {#736 ▶}
+    ]
+    #escapeWhenCastingToString: false
+  }
+  +sectionNumber: "B"
+  +specialApproval: null
+  +sectionPartOfTerm: 
+Uisits\AitsApi\Response\CourseDetail
+\
+SectionPartOfTerm {#815 ▼
+    #_additional: []
+    #_dataContext: null
+    +code: "1"
+    +description: "Full Term"
+  }
+  +sectionMeetingType: 
+Uisits\AitsApi\Response\CourseDetail
+\
+SectionMeetingType {#862 ▼
+    #_additional: []
+    #_dataContext: null
+    +code: "CLAS"
+    +description: "Class"
+  }
+  +sectionMeetingScheduleType: 
+Uisits\AitsApi\Response\CourseDetail
+\
+SectionMeetingScheduleType {#901 ▼
+    #_additional: []
+    #_dataContext: null
+    +code: "ONL"
+    +description: "Online"
+  }
+  +sectionSession: 
+Uisits\AitsApi\Response\CourseDetail
+\
+SectionSession {#940 ▼
+    #_additional: []
+    #_dataContext: null
+    +code: "O"
+    +description: "Online"
+  }
+  +sectionBuilding: null
+  +sectionWaitAvail: 50
+  +sectionWaitCapacity: 50
+  +sectionWaitCount: 0
 }
 ```
