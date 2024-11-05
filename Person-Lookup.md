@@ -108,3 +108,44 @@ Uisits\AitsApi\Response\Person\Netid {#555 ▼ // routes/web.php:41
   +campusDomain: "uis.edu"
 }
 ```
+
+# Azure Request
+```php
+AitsAzurePersonLookup::get(uin:'xxxxxxxxx')
+```
+
+# Azure Response
+```php
+Uisits\AitsApi\Response\AzurePerson\AzurePerson {#1421 ▼ // routes/web.php:75
+  #_additional: []
+  #_dataContext: null
+  +identity: 
+Uisits\AitsApi\Response\AzurePerson
+\
+Identity {#380 ▶}
+  +names: 
+Uisits\AitsApi\Response\AzurePerson
+\
+NameCollection {#462 ▶}
+  +biodemo: 
+Uisits\AitsApi\Response\AzurePerson
+\
+Bio {#774 ▶}
+  +address: 
+Uisits\AitsApi\Response\AzurePerson
+\
+AddressCollection {#802 ▶}
+  +email: 
+Uisits\AitsApi\Response\AzurePerson
+\
+EmailCollection {#1353 ▶}
+  +phone: 
+Uisits\AitsApi\Response\AzurePerson
+\
+PhoneCollection {#1335 ▶}
+  +employee: 
+Uisits\AitsApi\Response\AzurePerson
+\
+Employee {#1432 ▶}
+}
+```
